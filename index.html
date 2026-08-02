@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Brand Schedule</title>
+    <style>
+        /* Internal Style Sheet */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0; /* Light grey background */
+            color: #333; /* Dark grey text */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* Align items to the top */
+            min-height: 100vh; /* Full viewport height */
+        }
+
+        h1 {
+            text-align: center;
+            color: #5a2d00; /* Deep brown for headings */
+            margin-bottom: 30px;
+            border-bottom: 2px solid #5a2d00;
+            padding-bottom: 10px;
+        }
+
+        table {
+            width: 80%; /* Table takes 80% of the width */
+            margin: 20px auto; /* Center the table with auto margins */
+            border-collapse: collapse; /* Remove space between borders */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+            background-color: #ffffff; /* White background for table */
+            border-radius: 8px; /* Rounded corners for the table */
+            overflow: hidden; /* Ensures rounded corners apply to content */
+        }
+
+        th, td {
+            border: 1px solid #ddd; /* Light grey borders for cells */
+            padding: 12px 15px; /* Padding inside cells */
+            text-align: left; /* Align text to the left */
+        }
+
+        /* Styling for table headers */
+        th {
+            background-color: #8a4b00; /* Richer brown for headers */
+            color: white; /* White text for headers */
+            font-weight: bold;
+            text-transform: uppercase; /* Uppercase header text */
+        }
+
+        /* Styling for alternating rows */
+        tr:nth-child(even) {
+            background-color: #f9f9f9; /* Slightly off-white for even rows */
+        }
+        tr:nth-child(odd) {
+            background-color: #ffffff; /* White for odd rows */
+        }
+
+        /* Specific row/column styling if needed */
+        tr.highlight {
+            background-color: #fff8e1 !important; /* Light yellow highlight for specific row */
+            font-weight: bold;
+        }
+
+        td.time-column {
+            width: 150px; /* Fixed width for the time column */
+            background-color: #fff0e0; /* Very light orange for time column */
+            font-weight: bold;
+            color: #8a4b00;
+        }
+
+        /* Styling for the entire table body */
+        tbody {
+            background-color: #ffffff; /* Ensure body is white */
+        }
+
+        /* Styling for specific cells if needed, e.g., a 'break' cell */
+        td.break-cell {
+            background-color: #e0e0e0; /* Grey for break cells */
+            font-style: italic;
+        }
+
+        .schedule-container {
+            width: 90%;
+            max-width: 1000px; /* Max width for the container */
+            background-color: #fff; /* White background for the content area */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow */
+            margin: 20px auto; /* Center the container */
+        }
+
+        .main-heading {
+            text-align: center;
+            color: #333;
+            margin-bottom: 40px;
+            font-size: 2.5em; /* Larger main heading */
+            font-family: 'Georgia', serif; /* A more elegant font */
+        }
+    </style>
+</head>
+<body>
+    <div class="schedule-container">
+        <h1 class="main-heading">My Clothing Brand Schedule</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th class="time-column">Time</th>
+                    <th>Activity</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="highlight">
+                    <td class="time-column">7:00 AM</td>
+                    <td>Morning Routine & Coffee</td>
+                    <td>Quick check of urgent emails, plan day's priorities.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">8:00 AM</td>
+                    <td>Design & Development</td>
+                    <td>Working on new collection sketches and tech packs.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">9:30 AM</td>
+                    <td>Team Sync Meeting</td>
+                    <td>Discuss ongoing projects, and marketing tasks with my partner.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">10:30 AM</td>
+                    <td>Production Oversight</td>
+                    <td>Checking in with my manufactue on current orders and quality control.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">12:00 PM</td>
+                    <td>Lunch Break</td>
+                    <td class="break-cell">Short break to recharge.</td>
+                </tr>
+                <tr class="highlight">
+                    <td class="time-column">1:00 PM</td>
+                    <td>Marketing & Social Media</td>
+                    <td>Plan and schedule social media posts, analyze ad campaign performance.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">2:30 PM</td>
+                    <td>E-commerce Management</td>
+                    <td>Update website product listings, manage inventory, process/ship orders.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">4:00 PM</td>
+                    <td>Customer Service</td>
+                    <td>Respond to customer inquiries via email and chat.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">5:00 PM</td>
+                    <td>Supplier & Logistics</td>
+                    <td>Coordinate with new fabric suppliers and shipping companies.</td>
+                </tr>
+                <tr>
+                    <td class="time-column">6:30 PM</td>
+                    <td>End of Day Review</td>
+                    <td>Final check/plan of tasks for tomorrow.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
